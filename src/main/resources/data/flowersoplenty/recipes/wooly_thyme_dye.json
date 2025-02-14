@@ -3,11 +3,11 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "flowersoplenty:iris_fancy_dress T"
+      "item": "flowersoplenty:wooly_thyme"
     }
   ],
   "result": {
     "item": "minecraft:purple_dye",
-    "count": 1
+    "count": 2
   }
 }

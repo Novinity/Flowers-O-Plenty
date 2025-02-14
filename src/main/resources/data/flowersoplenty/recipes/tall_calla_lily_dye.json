@@ -3,11 +3,11 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "flowersoplenty:mexian_sage"
+      "item": "flowersoplenty:tall_calla_lily"
     }
   ],
   "result": {
-    "item": "minecraft:purple_dye",
-    "count": 1
+    "item": "minecraft:white_dye",
+    "count": 2
   }
 }

@@ -2,6 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1.20.1.FlowersOPlenty.main.iml" filepath="$PROJECT_DIR$/.idea/modules/1.20.1.FlowersOPlenty.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1.20.1.FlowersOPlenty.test.iml" filepath="$PROJECT_DIR$/.idea/modules/1.20.1.FlowersOPlenty.test.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/FlowersOPlenty.main.iml" filepath="$PROJECT_DIR$/.idea/modules/FlowersOPlenty.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/FlowersOPlenty.test.iml" filepath="$PROJECT_DIR$/.idea/modules/FlowersOPlenty.test.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/io.github.novinity.FlowersOPlenty.main.iml" filepath="$PROJECT_DIR$/.idea/modules/io.github.novinity.FlowersOPlenty.main.iml" />

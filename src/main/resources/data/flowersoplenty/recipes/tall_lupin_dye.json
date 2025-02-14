@@ -3,11 +3,11 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "flowersoplenty:flowering_current T"
+      "item": "flowersoplenty:tall_lupin"
     }
   ],
   "result": {
-    "item": "minecraft:pink_dye",
-    "count": 1
+    "item": "minecraft:purple_dye",
+    "count": 2
   }
 }
