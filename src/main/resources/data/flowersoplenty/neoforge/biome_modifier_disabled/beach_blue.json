@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#flowersoplenty:is_beach_blue",
+  "features": "flowersoplenty:beach_blue",
+  "step": "vegetal_decoration"
+}

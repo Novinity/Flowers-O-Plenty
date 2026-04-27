@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:sparse_jungle",
+  "features": "flowersoplenty:jungle_lilac",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:deep_dark",
+  "features": "flowersoplenty:fungus_blue",
+  "step": "vegetal_decoration"
+}

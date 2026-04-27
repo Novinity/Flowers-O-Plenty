@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#flowersoplenty:is_cherry",
+  "features": "flowersoplenty:cherry",
+  "step": "vegetal_decoration"
+}

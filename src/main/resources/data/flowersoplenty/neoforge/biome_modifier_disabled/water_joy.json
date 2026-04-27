@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#flowersoplenty:is_water_joy",
+  "features": "flowersoplenty:water_joy",
+  "step": "vegetal_decoration"
+}

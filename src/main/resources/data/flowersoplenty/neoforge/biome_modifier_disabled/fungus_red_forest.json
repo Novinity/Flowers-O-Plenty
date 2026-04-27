@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#flowersoplenty:is_fungus_red_forest",
+  "features": "flowersoplenty:fungus_red_forest",
+  "step": "vegetal_decoration"
+}

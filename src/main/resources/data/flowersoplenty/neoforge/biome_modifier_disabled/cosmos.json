@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:plains",
+  "features": "flowersoplenty:cosmos",
+  "step": "vegetal_decoration"
+}

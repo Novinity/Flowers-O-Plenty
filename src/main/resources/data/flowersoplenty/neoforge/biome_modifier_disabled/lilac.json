@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#flowersoplenty:is_lilac",
+  "features": "flowersoplenty:lilac",
+  "step": "vegetal_decoration"
+}

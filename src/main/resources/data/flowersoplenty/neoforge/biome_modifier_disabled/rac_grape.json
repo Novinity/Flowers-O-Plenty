@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#flowersoplenty:is_rac_grape",
+  "features": "flowersoplenty:rac_grape",
+  "step": "vegetal_decoration"
+}
